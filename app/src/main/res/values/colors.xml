@@ -1,0 +1,10 @@
+<resources>
+    <color name="bg_dark">#1A1114</color>
+    <color name="bg_mid">#2D1B22</color>
+    <color name="pink_brand">#FF4865</color>
+    <color name="pink_magenta">#E91E63</color>
+    <color name="rose_soft">#FF7B93</color>
+    <color name="gold">#FFC24B</color>
+    <color name="warm_white">#FFF0F3</color>
+    <color name="hangup_bg">#4E3444</color>
+</resources>

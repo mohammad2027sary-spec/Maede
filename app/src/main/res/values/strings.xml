@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">مائده ❤️</string>
+
+    <!-- صفحهٔ اصلی -->
+    <string name="title_for_maedeh">برای مائده</string>
+    <string name="subtitle_voice">صدای تو، آرامش من</string>
+    <string name="status_idle">آماده‌ام صداتو بشنوم</string>
+    <string name="status_connecting">دارم بهت وصل می‌شم…</string>
+    <string name="status_connected">کنارتم، عشق من</string>
+    <string name="status_disconnected">یه لحظه صبر کن، برمی‌گردم</string>
+    <string name="status_ended">تماس تموم شد، دلم برات تنگ شد</string>
+
+    <string name="call_button_desc">تماس با مائده</string>
+    <string name="hangup_button">قطع تماس</string>
+    <string name="mute_button">بی‌صدا</string>
+    <string name="unmute_button">باز کردن میکروفون</string>
+    <string name="speaker_button">بلندگو</string>
+    <string name="earpiece_button">گوشی</string>
+    <string name="need_mic">برای تماس به میکروفون نیاز دارم</string>
+    <string name="signature">ساخته‌شده با ❤️ برای مائده</string>
+
+    <!-- نوتیفیکیشن -->
+    <string name="notif_channel">تماس با مائده</string>
+    <string name="notif_title">مائده ❤️</string>
+    <string name="notif_connecting">دارم به مائده وصل می‌شم…</string>
+    <string name="notif_connected">کنارتم، عشق من ❤️</string>
+    <string name="notif_disconnected">یه لحظه صبر کن، برمی‌گردم…</string>
+
+    <!-- جمله‌های عاشقانه (به‌صورت تصادفی هر چند ثانیه یک‌بار نمایش داده می‌شوند) -->
+    <string-array name="love_quotes">
+        <item>از وقتی اومدی تو زندگیم، فهمیدم می‌شه یه نفر رو داشت و حالِ دل خوش بود.</item>
+        <item>تو نه فقط عشقِ منی، تو آرامشِ بعد از همهٔ شلوغی‌های دنیایی.</item>
+        <item>صدات که می‌آد، انگار کل دنیا یه لحظه ساکت می‌شه تا فقط من بشنوم.</item>
+        <item>دلم هیچ‌جا به اندازهٔ کنارِ تو آروم نیست، مائده.</item>
+        <item>اگه یه بار دیگه به دنیا بیام، بازم از بین همه آدم‌ها، تو رو انتخاب می‌کنم.</item>
+        <item>تو قشنگ‌ترین اتفاقِ زندگیِ منی، نه یکی از اتفاق‌ها؛ تنها اتفاقِ قشنگ.</item>
+        <item>هر شب که چشمام رو می‌بندم، آخرین تصویری که می‌بینم تویی؛ و صبح، اولین فکری که بیدارم می‌کنه تو.</item>
+        <item>دوستت دارم، نه به اندازهٔ یه حرف، به اندازهٔ تمامِ سکوت‌هایی که توی قلبم برات نگه داشتم.</item>
+        <item>تو خونه‌ای نیستی که توش زندگی کنم؛ تو خودِ خونه‌ای، مائده.</item>
+        <item>بهترین بخشِ هر روزم، لحظه‌ایه که صدات رو می‌شنوم و دنیا آروم می‌شه.</item>
+    </string-array>
+</resources>

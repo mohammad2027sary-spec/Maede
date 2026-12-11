@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="28dp">
+
+        <!-- عنوان -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/title_for_maedeh"
+            android:textColor="@color/warm_white"
+            android:textSize="30sp"
+            android:fontFamily="sans-serif-medium"
+            android:layout_marginTop="24dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/subtitle_voice"
+            android:textColor="@color/rose_soft"
+            android:textSize="15sp"
+            android:layout_marginTop="6dp" />
+
+        <!-- قلب تماس -->
+        <ImageButton
+            android:id="@+id/callButton"
+            android:layout_width="130dp"
+            android:layout_height="130dp"
+            android:layout_marginTop="36dp"
+            android:background="@drawable/btn_call_gradient"
+            android:src="@drawable/ic_heart"
+            android:contentDescription="@string/call_button_desc"
+            android:elevation="10dp"
+            android:padding="32dp"
+            android:scaleType="fitCenter" />
+
+        <!-- وضعیت -->
+        <TextView
+            android:id="@+id/statusText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="@string/status_idle"
+            android:textColor="@color/rose_soft"
+            android:textSize="16sp" />
+
+        <!-- بی‌صدا / بلندگو -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:orientation="horizontal">
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/muteButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="12dp"
+                android:enabled="false"
+                android:text="@string/mute_button"
+                android:textColor="@color/warm_white"
+                android:background="@drawable/btn_hangup"
+                android:paddingStart="24dp"
+                android:paddingEnd="24dp"
+                android:paddingTop="10dp"
+                android:paddingBottom="10dp" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/speakerButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:enabled="false"
+                android:text="@string/speaker_button"
+                android:textColor="@color/warm_white"
+                android:background="@drawable/btn_hangup"
+                android:paddingStart="24dp"
+                android:paddingEnd="24dp"
+                android:paddingTop="10dp"
+                android:paddingBottom="10dp" />
+        </LinearLayout>
+
+        <!-- جملهٔ عاشقانه (به‌صورت تصادفی عوض می‌شود) -->
+        <TextView
+            android:id="@+id/loveQuote"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/card_love"
+            android:padding="18dp"
+            android:text="@string/status_idle"
+            android:textColor="@color/warm_white"
+            android:textSize="14sp"
+            android:lineSpacingExtra="4dp"
+            android:gravity="center" />
+
+        <!-- دکمهٔ قطع تماس -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/hangupButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:enabled="false"
+            android:text="@string/hangup_button"
+            android:textColor="@color/warm_white"
+            android:background="@drawable/btn_hangup"
+            android:paddingStart="36dp"
+            android:paddingEnd="36dp"
+            android:paddingTop="12dp"
+            android:paddingBottom="12dp" />
+
+        <!-- امضای کوچک -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:text="@string/signature"
+            android:textColor="@color/gold"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+</ScrollView>
